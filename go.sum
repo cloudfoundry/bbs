@@ -596,8 +596,6 @@ code.cloudfoundry.org/bbs/encryption v1.28.0 h1:6xu7lLR+kOz3ePnBXDn08dzloNtY7xwW
 code.cloudfoundry.org/bbs/encryption v1.28.0/go.mod h1:jlv0T8xoAgLCOhQIzx4rSskBCFnHBPWHc9hdcIL156o=
 code.cloudfoundry.org/bbs/format v1.20.0 h1:a4z7V7y7jkJr3Wy1ifCfHfYuE/L9FRCTVuK+boWG7k8=
 code.cloudfoundry.org/bbs/format v1.20.0/go.mod h1:FdFMlw+wq82sevW98yrMSPI/L4IefeSK4YoiZlw7stg=
-code.cloudfoundry.org/bbs/models v1.29.0 h1:djNAJQNd6PmXkSr2/X8Og4YD2+itoIe1puoiHuheurE=
-code.cloudfoundry.org/bbs/models v1.29.0/go.mod h1:WTsL0BD6F3b1QKkPemTM2iOQfKK3/62HWV11Lxu8aGw=
 code.cloudfoundry.org/cfhttp/v2 v2.103.0 h1:wiY6HFwvLcXhy6+lHo8Wmd+wsTzqgr7Ycps7S5j3wD4=
 code.cloudfoundry.org/cfhttp/v2 v2.103.0/go.mod h1:NI/Gvf73fXF/cwy3fPrkJgbn73i+zdkVpyEl95yuzbM=
 code.cloudfoundry.org/clock v1.96.0 h1:7jHacz+fcodeUtZpB9RmTXxXXNUMxHJbHxNgkFCItVU=
@@ -947,6 +945,8 @@ github.com/prometheus/client_model v0.0.0-20190812154241-14fe0d1b01d4/go.mod h1:
 github.com/prometheus/client_model v0.2.0/go.mod h1:xMI15A0UPsDsEKsMN9yxemIoYk6Tm2C1GtYGdfGttqA=
 github.com/prometheus/client_model v0.3.0/go.mod h1:LDGWKZIo7rky3hgvBe+caln+Dr3dPggB5dvjtD7w9+w=
 github.com/remyoudompheng/bigfft v0.0.0-20200410134404-eec4a21b6bb0/go.mod h1:qqbHyh8v60DhA7CoWK5oRCqLrMHRGoxYCSS9EjAz6Eo=
+github.com/rkoster/bbs/models v1.19.1-0.20261201152039-fd22754eaa41 h1:m2kv+WeB7aSn4IRZ5z2cRbCGIXpHPpvBqajR/vAKHAQ=
+github.com/rkoster/bbs/models v1.19.1-0.20261201152039-fd22754eaa41/go.mod h1:tnJlzjhRkG9BPy7SVVtJcHq0jAH3cgxQ2l4i7Sz3VOc=
 github.com/rogpeppe/fastuuid v1.2.0/go.mod h1:jVj6XXZzXRy/MSR5jhDC/2q6DgLz+nrA6LYCDYWNEvQ=
 github.com/rogpeppe/go-internal v1.3.0/go.mod h1:M8bDsm7K2OlrFYOpmOWEs/qY81heoFRclV5y23lUDJ4=
 github.com/rogpeppe/go-internal v1.6.1/go.mod h1:xXDCJY+GAPziupqXw64V24skbSoqbTEfhy4qGm1nDQc=

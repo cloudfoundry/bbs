@@ -5,7 +5,7 @@ code.cloudfoundry.org/bbs/encryption/encryptionfakes
 # code.cloudfoundry.org/bbs/format v1.20.0
 ## explicit; go 1.26.2
 code.cloudfoundry.org/bbs/format
-# code.cloudfoundry.org/bbs/models v1.29.0
+# code.cloudfoundry.org/bbs/models v1.29.0 => github.com/rkoster/bbs/models v1.19.1-0.20261201152039-fd22754eaa41
 ## explicit; go 1.26.2
 code.cloudfoundry.org/bbs/models
 code.cloudfoundry.org/bbs/models/test/matchers
@@ -418,3 +418,4 @@ google.golang.org/protobuf/types/known/anypb
 google.golang.org/protobuf/types/known/durationpb
 google.golang.org/protobuf/types/known/timestamppb
 # github.com/tedsuo/ifrit => github.com/tedsuo/ifrit v0.0.0-20260418191334-846868129986
+# code.cloudfoundry.org/bbs/models => github.com/rkoster/bbs/models v1.19.1-0.20261201152039-fd22754eaa41

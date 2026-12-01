@@ -62,3 +62,5 @@ require (
 
 // pin ifrit until https://github.com/tedsuo/ifrit/pull/48 is merged
 replace github.com/tedsuo/ifrit => github.com/tedsuo/ifrit v0.0.0-20260418191334-846868129986
+
+replace code.cloudfoundry.org/bbs/models => github.com/rkoster/bbs/models v1.19.1-0.20261201152039-fd22754eaa41
