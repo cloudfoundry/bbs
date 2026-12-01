@@ -5,21 +5,21 @@ go 1.27.3
 require (
 	code.cloudfoundry.org/bbs/encryption v1.31.0
 	code.cloudfoundry.org/bbs/format v1.22.0
-	code.cloudfoundry.org/bbs/models v1.32.0
-	code.cloudfoundry.org/cfhttp/v2 v2.104.0
-	code.cloudfoundry.org/clock v1.97.0
-	code.cloudfoundry.org/debugserver v0.124.0
-	code.cloudfoundry.org/diego-db-helpers v0.27.0
-	code.cloudfoundry.org/diego-logging-client v0.134.0
-	code.cloudfoundry.org/durationjson v0.99.0
+	code.cloudfoundry.org/bbs/models v1.33.0
+	code.cloudfoundry.org/cfhttp/v2 v2.105.0
+	code.cloudfoundry.org/clock v1.98.0
+	code.cloudfoundry.org/debugserver v0.125.0
+	code.cloudfoundry.org/diego-db-helpers v0.28.0
+	code.cloudfoundry.org/diego-logging-client v0.135.0
+	code.cloudfoundry.org/durationjson v0.100.0
 	code.cloudfoundry.org/go-loggregator/v9 v9.2.1
 	code.cloudfoundry.org/inigo v0.0.0-20250908175034-b7230e46c815
-	code.cloudfoundry.org/lager/v3 v3.96.0
-	code.cloudfoundry.org/locket v1.22.0
-	code.cloudfoundry.org/routing-info v1.23.0
-	code.cloudfoundry.org/tlsconfig v0.73.0
+	code.cloudfoundry.org/lager/v3 v3.97.0
+	code.cloudfoundry.org/locket v1.23.0
+	code.cloudfoundry.org/routing-info v1.24.0
+	code.cloudfoundry.org/tlsconfig v0.74.0
 	code.cloudfoundry.org/workpool v0.0.0-20250911194158-1489753f182e
-	github.com/go-sql-driver/mysql v1.10.2
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/go-test/deep v1.1.2
 	github.com/gogo/protobuf v1.3.2
 	github.com/jackc/pgx/v5 v5.13.0
@@ -56,7 +56,7 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/tools v0.53.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261130183617-828f6ef09496 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
 
