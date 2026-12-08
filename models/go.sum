@@ -1,7 +1,7 @@
 code.cloudfoundry.org/bbs/encryption v1.33.0 h1:bFdk064c1LDogNuAkFx0T29WR0H3LoZT9HfwIJI3HOE=
 code.cloudfoundry.org/bbs/encryption v1.33.0/go.mod h1:zci+xG1rKlOhxBp+pKmWJMxFhPiUNrYuQ+UkIhfZqGE=
-code.cloudfoundry.org/bbs/format v1.23.0 h1:at5tEwJvANy2wcjsyYZFjc0dCQaCPIXbYlA3eZdeSmA=
-code.cloudfoundry.org/bbs/format v1.23.0/go.mod h1:Ls+12zzuZbVxMf+pTDXUWjHIrsZjYvgwb+LW1FzBsA4=
+code.cloudfoundry.org/bbs/format v1.24.0 h1:e4ikt6TpaIAY0O8Dkog5kvbmn8pJ8uzgqD/hdPcbeqQ=
+code.cloudfoundry.org/bbs/format v1.24.0/go.mod h1:K3g5wtGMCiE09n/v7GgtqtK1HDsUBqqlFaGQLgtbg/o=
 code.cloudfoundry.org/lager/v3 v3.97.0 h1:rbENHk56U4MpTkWJ7bmm0il9iu7ugLYItCP0aa+nKvg=
 code.cloudfoundry.org/lager/v3 v3.97.0/go.mod h1:jBRgS/HFbvVbw6LE/0ERvaTK2h2zss/M/nT0Qut0Q2o=
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
