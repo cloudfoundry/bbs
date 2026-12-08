@@ -596,8 +596,8 @@ code.cloudfoundry.org/bbs/encryption v1.33.0 h1:bFdk064c1LDogNuAkFx0T29WR0H3LoZT
 code.cloudfoundry.org/bbs/encryption v1.33.0/go.mod h1:zci+xG1rKlOhxBp+pKmWJMxFhPiUNrYuQ+UkIhfZqGE=
 code.cloudfoundry.org/bbs/format v1.23.0 h1:at5tEwJvANy2wcjsyYZFjc0dCQaCPIXbYlA3eZdeSmA=
 code.cloudfoundry.org/bbs/format v1.23.0/go.mod h1:Ls+12zzuZbVxMf+pTDXUWjHIrsZjYvgwb+LW1FzBsA4=
-code.cloudfoundry.org/bbs/models v1.33.0 h1:bP/OMocSnvOac6r5LgWDjWSliyg0Q1QWngJp3LHz0gc=
-code.cloudfoundry.org/bbs/models v1.33.0/go.mod h1:g+5dx1jgyTI6r4yILvOFJ7NH4OqIQAEhFecUgQcFwik=
+code.cloudfoundry.org/bbs/models v1.34.0 h1:l/fH6Tb5+Bx/WiYfC4wxkSft9ucbvAWHjFULoxH/+78=
+code.cloudfoundry.org/bbs/models v1.34.0/go.mod h1:lBUKGr7qcHQWHVbTDDu8LnQvh4awE+dzuCXW+5xYVq0=
 code.cloudfoundry.org/cfhttp/v2 v2.105.0 h1:yyZnVLS0VyxruG1Bc1iMo8BQaJZX5wL0B3AwQZF0XSw=
 code.cloudfoundry.org/cfhttp/v2 v2.105.0/go.mod h1:A3nYsrATypmqbfvrxi8QN9N7ZnfZtl7JtuAYTBq3SfI=
 code.cloudfoundry.org/clock v1.98.0 h1:neA8ePBRIvsuHipMGJwkwLh8kVeLYSE+lDoFWVij+oo=
