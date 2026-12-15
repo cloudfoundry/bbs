@@ -3,7 +3,7 @@ module code.cloudfoundry.org/bbs/models
 go 1.26.7
 
 require (
-	code.cloudfoundry.org/bbs/format v1.24.0
+	code.cloudfoundry.org/bbs/format v1.25.0
 	code.cloudfoundry.org/lager/v3 v3.98.0
 	github.com/go-test/deep v1.2.0
 	github.com/gogo/protobuf v1.3.2
