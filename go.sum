@@ -592,8 +592,8 @@ cloud.google.com/go/workflows v1.7.0/go.mod h1:JhSrZuVZWuiDfKEFxU0/F1PQjmpnpcoIS
 cloud.google.com/go/workflows v1.8.0/go.mod h1:ysGhmEajwZxGn1OhGOGKsTXc5PyxOc0vfKf5Af+to4M=
 cloud.google.com/go/workflows v1.9.0/go.mod h1:ZGkj1aFIOd9c8Gerkjjq7OW7I5+l6cSvT3ujaO/WwSA=
 cloud.google.com/go/workflows v1.10.0/go.mod h1:fZ8LmRmZQWacon9UCX1r/g/DfAXx5VcPALq2CxzdePw=
-code.cloudfoundry.org/bbs/encryption v1.36.0 h1:3rysMevrbI+1F+W7avXpUyePar6UpmszvenOdI4Kat8=
-code.cloudfoundry.org/bbs/encryption v1.36.0/go.mod h1:ZR+pXsun2JnAI0KN7gM9IvrNf7rwgKcx6jgOFLZMiy8=
+code.cloudfoundry.org/bbs/encryption v1.37.0 h1:7DsxvQzL4pNyLjiPbOjmEF7e4PsrPmZsGfi+y9rS7xQ=
+code.cloudfoundry.org/bbs/encryption v1.37.0/go.mod h1:ZR+pXsun2JnAI0KN7gM9IvrNf7rwgKcx6jgOFLZMiy8=
 code.cloudfoundry.org/bbs/format v1.25.0 h1:h9yCmI1Wf4Xd+iDu/0EpSFINpkM7pU9HJueJyJ8J0RA=
 code.cloudfoundry.org/bbs/format v1.25.0/go.mod h1:4W6FWSJPzKvIZaNC3LF1Lc3OawDFlIK9TAINACq09fQ=
 code.cloudfoundry.org/bbs/models v1.37.0 h1:yfz8JaefEAXvZijdF54YN/s2B4slMjsP3prOFYKTiIc=
