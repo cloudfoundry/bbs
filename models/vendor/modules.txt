@@ -1,5 +1,5 @@
-# code.cloudfoundry.org/bbs/encryption v1.35.0
-## explicit; go 1.26.2
+# code.cloudfoundry.org/bbs/encryption v1.37.0
+## explicit; go 1.26.7
 code.cloudfoundry.org/bbs/encryption
 # code.cloudfoundry.org/bbs/format v1.25.0
 ## explicit; go 1.26.7

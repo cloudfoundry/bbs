@@ -1,5 +1,5 @@
-code.cloudfoundry.org/bbs/encryption v1.35.0 h1:ULZZgXf8F4D2KBJOxK7aBgBWt975FNYusZN02H1xtGM=
-code.cloudfoundry.org/bbs/encryption v1.35.0/go.mod h1:cR8OW5eudisj5tyMW9rXVksiWqPHcGFMWERUqq0S3X8=
+code.cloudfoundry.org/bbs/encryption v1.37.0 h1:7DsxvQzL4pNyLjiPbOjmEF7e4PsrPmZsGfi+y9rS7xQ=
+code.cloudfoundry.org/bbs/encryption v1.37.0/go.mod h1:ZR+pXsun2JnAI0KN7gM9IvrNf7rwgKcx6jgOFLZMiy8=
 code.cloudfoundry.org/bbs/format v1.25.0 h1:h9yCmI1Wf4Xd+iDu/0EpSFINpkM7pU9HJueJyJ8J0RA=
 code.cloudfoundry.org/bbs/format v1.25.0/go.mod h1:4W6FWSJPzKvIZaNC3LF1Lc3OawDFlIK9TAINACq09fQ=
 code.cloudfoundry.org/lager/v3 v3.98.0 h1:hV1wJX0qwiEybeqjzH12Crht7aj3A7EEDn5sOvVZRfk=
