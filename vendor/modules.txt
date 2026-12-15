@@ -5,8 +5,8 @@ code.cloudfoundry.org/bbs/encryption/encryptionfakes
 # code.cloudfoundry.org/bbs/format v1.25.0
 ## explicit; go 1.26.7
 code.cloudfoundry.org/bbs/format
-# code.cloudfoundry.org/bbs/models v1.37.0
-## explicit; go 1.26.2
+# code.cloudfoundry.org/bbs/models v1.38.0
+## explicit; go 1.26.7
 code.cloudfoundry.org/bbs/models
 code.cloudfoundry.org/bbs/models/test/matchers
 code.cloudfoundry.org/bbs/models/test/model_helpers
