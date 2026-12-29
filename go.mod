@@ -3,7 +3,7 @@ module code.cloudfoundry.org/bbs
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/bbs/encryption v1.38.0
+	code.cloudfoundry.org/bbs/encryption v1.39.0
 	code.cloudfoundry.org/bbs/format v1.27.0
 	code.cloudfoundry.org/bbs/models v1.40.0
 	code.cloudfoundry.org/cfhttp/v2 v2.107.0
