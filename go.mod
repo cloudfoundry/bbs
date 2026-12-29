@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	code.cloudfoundry.org/bbs/encryption v1.39.0
 	code.cloudfoundry.org/bbs/format v1.27.0
-	code.cloudfoundry.org/bbs/models v1.40.0
+	code.cloudfoundry.org/bbs/models v1.41.0
 	code.cloudfoundry.org/cfhttp/v2 v2.107.0
 	code.cloudfoundry.org/clock v1.100.0
 	code.cloudfoundry.org/debugserver v0.128.0
